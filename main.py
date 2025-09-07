@@ -12,6 +12,9 @@ def main():
     x = 0
     
     while x == 0:
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                return
         screen.fill(color=000)
         pygame.display.flip()
 
